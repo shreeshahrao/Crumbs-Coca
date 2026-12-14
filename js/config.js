@@ -9,10 +9,10 @@ window.CC_CONFIG = {
 
   // WhatsApp number in international format, digits only (e.g. '919876543210').
   // While empty, WhatsApp buttons open WhatsApp and let the customer pick the chat.
-  whatsapp: '',
+  whatsapp: '916362329702',
 
   // Shown on the Contact page and footer when set (e.g. '+91 98765 43210').
-  phone: '',
+  phone: '+91 63623 29702',
   email: '',
 
   // Instagram handle without the @. The design used @crumbandcocoa — confirm it is yours.
