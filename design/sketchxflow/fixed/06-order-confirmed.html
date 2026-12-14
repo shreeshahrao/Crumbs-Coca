@@ -1,0 +1,3025 @@
+<!doctype html>
+<html lang="en"><head>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          page: '#FDFBF7',
+          surface: '#FFFFFF',
+          ink: '#2D241E',
+          'ink-muted': '#7A6E65',
+          brand: '#9A5B32',
+          'brand-light': '#F4ECE4',
+          border: '#E8E1D9',
+          skeleton: '#EADFD5',
+          'skeleton-highlight': '#F7F2ED'
+        }
+      }
+    }
+  }
+</script>
+<meta name="color-scheme" content="only light" data-sxf-robust=""><style data-sxf-robust="">:root{--sxf-img-ph:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90'%3E%3Crect width='120' height='90' fill='%23ecebe8'/%3E%3Cpath d='M44 58l11-13 8 9 6-6 9 10z' fill='%23b8b4ac'/%3E%3Ccircle cx='70' cy='36' r='5' fill='%23b8b4ac'/%3E%3C/svg%3E");--sxf-img-wait:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90'%3E%3Crect width='120' height='90' fill='%23ecebe8'/%3E%3C/svg%3E")}:where(h1,h2,h3,h4,h5,h6,p,li,blockquote,figcaption,dd,dt,a,button,label,td,th,span,strong,em){overflow-wrap:break-word}img[data-sxf-fallback]{content:var(--sxf-img-ph);object-fit:cover;background:#ecebe8}img[data-sxf-fallback][src*='placehold'],img[data-sxf-fallback][data-sxf-img-slot]{content:var(--sxf-img-wait)}@media (max-width:639.98px){:is(#sxf-hidden,.hidden):is([class*="sm:flex"],[class*="sm:block"],[class*="sm:grid"],[class*="sm:inline"]):not([class*="hover:"],[class*="focus"],[class*="group-"],[class*="peer-"],[class*="open:"],[class*="data-"],[class*="aria-"],[class*="["],[class*="@"]){display:none}}@media (max-width:767.98px){:is(#sxf-hidden,.hidden):is([class*="md:flex"],[class*="md:block"],[class*="md:grid"],[class*="md:inline"]):not([class*="hover:"],[class*="focus"],[class*="group-"],[class*="peer-"],[class*="open:"],[class*="data-"],[class*="aria-"],[class*="["],[class*="@"],[class*="sm:"]){display:none}}@media (max-width:1023.98px){:is(#sxf-hidden,.hidden):is([class*="lg:flex"],[class*="lg:block"],[class*="lg:grid"],[class*="lg:inline"]):not([class*="hover:"],[class*="focus"],[class*="group-"],[class*="peer-"],[class*="open:"],[class*="data-"],[class*="aria-"],[class*="["],[class*="@"],[class*="sm:"],[class*="md:"]){display:none}}</style><script data-sxf-robust="">document.addEventListener('error',function(e){var i=e.target;if(i&&i.tagName==='IMG'&&!i.hasAttribute('data-sxf-fallback'))i.setAttribute('data-sxf-fallback','1');},true);</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&amp;family=DM+Sans:wght@100;200;300;400;500;600;700;800;900&amp;family=Fraunces:wght@100;200;300;400;500;600;700;800;900&amp;display=swap">
+<title>06 · Order Confirmed · Crumb &amp; Cocoa</title>
+<style>
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 2895px;
+  margin: 0 auto;
+  overflow-x: clip;
+}
+
+:where(button, a, label, form) {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  text-decoration: none;
+}
+
+:where(button) {
+  appearance: none;
+  cursor: pointer;
+}
+
+:where(input, textarea, select) {
+  display: block;
+  box-sizing: border-box;
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  resize: none;
+}
+
+:where(input, textarea)::placeholder {
+  color: inherit;
+  opacity: 1;
+}
+
+:where(h1, h2, h3, p) {
+  margin: 0;
+}
+
+:where(.sxf-choice) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:where(button, a, input, textarea, select, label):focus-visible {
+  outline: 2px solid #2F6FED;
+  outline-offset: 2px;
+}
+
+.s-06-order-confirmed {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: linear-gradient(rgba(249,243,223,1),rgba(249,243,223,1));
+  border-radius: 0px 0px 0px 0px;
+  overflow: hidden;
+  width: 1440px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.frame {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  border-radius: 0px 0px 0px 0px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.header {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  background: linear-gradient(rgba(249,243,223,0.95),rgba(249,243,223,0.95));
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px -1px 0 0 rgba(230,219,192,1);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 1px;
+}
+
+.frame-2 {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  height: 80px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 378.1px;
+  padding: 0px 48px 0px 48px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.link {
+  position: relative;
+  flex-shrink: 0;
+  width: 266.66px;
+  height: 48px;
+  border-radius: 8px 8px 8px 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  padding: 0px 4px 0px 4px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  overflow: visible;
+}
+
+.crumb-cocoa {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Dancing Script", cursive, ui-sans-serif, sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.1111099999999998;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+}
+
+.primary {
+  position: relative;
+  flex-shrink: 0;
+  width: 76.33px;
+  height: 44px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.link-2 {
+  position: relative;
+  flex-shrink: 0;
+  width: 76.33px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px -2px 0 0 rgba(98,38,38,1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 13px;
+}
+
+.home {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 11px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.42857;
+  letter-spacing: 0.05em;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.frame-3 {
+  position: relative;
+  flex-shrink: 0;
+  width: 244.81px;
+  height: 44px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.order-on-whatsapp {
+  position: relative;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(rgba(255,255,255,1),rgba(255,255,255,1));
+  border-radius: 22px 22px 22px 22px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  padding: 1px 1px 1px 1px;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-2 {
+  position: relative;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  overflow: visible;
+}
+
+.cart-0-items {
+  position: relative;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(rgba(255,255,255,1),rgba(255,255,255,1));
+  border-radius: 22px 22px 22px 22px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+}
+
+.icon-3 {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  width: 20px;
+  height: 20px;
+  overflow: visible;
+}
+
+.frame-4 {
+  position: absolute;
+  left: 27px;
+  top: -3px;
+  background: linear-gradient(rgba(185,151,91,1),rgba(185,151,91,1));
+  border-radius: 10px 10px 10px 10px;
+  width: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 1.5px;
+}
+
+.s-0 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 1.5px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: left;
+  color: #FFFFFF;
+  white-space: pre;
+}
+
+.link-3 {
+  position: relative;
+  flex-shrink: 0;
+  width: 132.81px;
+  background: linear-gradient(rgba(98,38,38,1),rgba(98,38,38,1));
+  border-radius: 22px 22px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 12px;
+}
+
+.order-now {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 12px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.42857;
+  letter-spacing: 0.06em;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.main {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  height: 2599px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 80px 48px 80px 48px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.frame-5 {
+  position: relative;
+  flex-shrink: 0;
+  height: 1162px;
+  width: 672px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.section-order-confirmed {
+  position: relative;
+  flex-shrink: 0;
+  height: 722px;
+  width: 672px;
+  background: linear-gradient(rgba(255,255,255,1),rgba(255,255,255,1));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1),0px 8px 24px 0px rgba(98,38,38,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 41px 41px 41px 41px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.frame-6 {
+  position: relative;
+  flex-shrink: 0;
+  height: 241px;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px -1px 0 0 rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0px 0px 33px 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.frame-7 {
+  position: relative;
+  flex-shrink: 0;
+  height: 64px;
+  width: 64px;
+  background: linear-gradient(rgba(46,111,64,0.1),rgba(46,111,64,0.1));
+  border-radius: 32px 32px 32px 32px;
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  padding: 0px 0px 0px 0px;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-4 {
+  position: relative;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  overflow: visible;
+}
+
+.frame-8 {
+  position: relative;
+  flex-shrink: 0;
+  height: 128px;
+  width: 448px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 7.75px;
+  padding: 0px 0px 0px 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.freshly-baked-made-to-order {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.33333;
+  letter-spacing: 0.12em;
+  text-align: center;
+  color: #8C6F3C;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.order-confirmed {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 448px;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #622626;
+  white-space: pre-wrap;
+}
+
+.thank-you-for-ordering-with-crum {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 448px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  color: #7A4E4E;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.frame-9 {
+  position: relative;
+  flex-shrink: 0;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px -1px 0 0 rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 25px;
+}
+
+.frame-10 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 24px;
+  width: 100%;
+  height: 266px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.frame-11 {
+  position: relative;
+  flex-shrink: 0;
+  height: 54px;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 330.73px;
+  padding: 14px 0px 14px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.order-id {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+}
+
+.frame-12 {
+  position: relative;
+  flex-shrink: 0;
+  width: 196.27px;
+  height: 26px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.cc-2026-4819 {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+}
+
+.copy-order-id {
+  position: relative;
+  flex-shrink: 0;
+  width: 70.34px;
+  height: 26px;
+  border-radius: 13px 13px 13px 13px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  padding: 5px 11px 5px 11px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.icon-5 {
+  position: relative;
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  overflow: visible;
+}
+
+.copy {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.33333;
+  text-align: center;
+  color: #7A4E4E;
+  white-space: pre;
+}
+
+.frame-13 {
+  position: relative;
+  flex-shrink: 0;
+  height: 53px;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px 1px 0 0 rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 346.79px;
+  padding: 15px 0px 14px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.delivery-slot {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+}
+
+.scheduled-delivery {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+}
+
+.frame-14 {
+  position: relative;
+  flex-shrink: 0;
+  height: 53px;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px 1px 0 0 rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 254.25px;
+  padding: 15px 0px 14px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.item {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+}
+
+.belgian-chocolate-truffle-1-kg-e {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+}
+
+.frame-15 {
+  position: relative;
+  flex-shrink: 0;
+  height: 53px;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px 1px 0 0 rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 411.07px;
+  padding: 15px 0px 14px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.delivery-area {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+}
+
+.mangaluru {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+}
+
+.frame-16 {
+  position: relative;
+  flex-shrink: 0;
+  height: 53px;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px 1px 0 0 rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 421.96px;
+  padding: 15px 0px 14px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.payment {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+}
+
+.frame-17 {
+  position: relative;
+  flex-shrink: 0;
+  width: 101.59px;
+  height: 24px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  padding: 0px 0px 0px 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.frame-18 {
+  position: relative;
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(rgba(46,111,64,1),rgba(46,111,64,1));
+  border-radius: 4px 4px 4px 4px;
+}
+
+.paid-via-upi {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 87.59px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: left;
+  color: #2E6F40;
+  white-space: pre-wrap;
+}
+
+.frame-19 {
+  position: relative;
+  flex-shrink: 0;
+  height: 84px;
+  width: 590px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 11.99px;
+  padding: 32px 0px 0px 0px;
+  align-items: center;
+  justify-content: center;
+}
+
+.link-4 {
+  position: relative;
+  flex-shrink: 0;
+  width: 245.77px;
+  height: 48px;
+  background: linear-gradient(rgba(98,38,38,1),rgba(98,38,38,1));
+  border-radius: 24px 24px 24px 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 14px 28px 14px 28px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.icon-6 {
+  position: relative;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  overflow: visible;
+}
+
+.track-on-whatsapp {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 166.77px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.42857;
+  letter-spacing: 0.06em;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre-wrap;
+  text-transform: uppercase;
+}
+
+.link-5 {
+  position: relative;
+  flex-shrink: 0;
+  width: 175.3px;
+  border-radius: 26px 26px 26px 26px;
+  box-shadow: inset 0 0 0 2px rgba(98,38,38,1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 16px;
+}
+
+.back-to-home {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 16px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.42857;
+  letter-spacing: 0.06em;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.section-freshly-baked-for-your-s {
+  position: relative;
+  flex-shrink: 0;
+  height: 290px;
+  width: 672px;
+  background: linear-gradient(rgba(255,255,255,1),rgba(255,255,255,1));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  padding: 33px 33px 33px 33px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.icon-7 {
+  position: relative;
+  flex-shrink: 0;
+  width: 224px;
+  height: 224px;
+  border-radius: 0px 0px 0px 0px;
+}
+
+.frame-20 {
+  position: relative;
+  flex-shrink: 0;
+  width: 358px;
+  height: 116px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.freshly-baked-for-your-slot {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.33333;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.your-cake-is-baked-fresh-on-the- {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 358px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.order-assistance {
+  position: relative;
+  flex-shrink: 0;
+  height: 86px;
+  width: 672px;
+  background: linear-gradient(rgba(255,201,203,0.35),rgba(255,201,203,0.35));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  padding: 21px 25px 21px 25px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.celebrations-deserve-planning-or {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 408.67px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.42857;
+  text-align: left;
+  color: #622626;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.link-6 {
+  position: relative;
+  flex-shrink: 0;
+  width: 198.33px;
+  height: 44px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  padding: 0px 0px 0px 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.message-us-on-whatsapp {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 177.33px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.42857;
+  text-align: left;
+  color: #622626;
+  white-space: pre-wrap;
+  text-decoration-line: underline;
+}
+
+.icon-8 {
+  position: relative;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  overflow: visible;
+}
+
+.section-how-every-order-comes-to {
+  position: relative;
+  flex-shrink: 0;
+  height: 287.5px;
+  width: 1344px;
+  background: linear-gradient(rgba(255,255,255,1),rgba(255,255,255,1));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 33px 33px 33px 33px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.frame-21 {
+  position: relative;
+  flex-shrink: 0;
+  height: 58px;
+  width: 1278px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 5.5px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.simple-ordering {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.33333;
+  letter-spacing: 0.12em;
+  text-align: left;
+  color: #8C6F3C;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.how-every-order-comes-together {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.frame-22 {
+  position: relative;
+  flex-shrink: 0;
+  width: 1278px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.frame-23 {
+  position: relative;
+  flex-shrink: 0;
+  width: 415.33px;
+  height: 139.5px;
+  background: linear-gradient(rgba(249,243,223,0.6),rgba(249,243,223,0.6));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 7.81px;
+  padding: 17px 17px 17px 17px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.s-01-choose {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.33333;
+  letter-spacing: 0.08em;
+  text-align: left;
+  color: #876B3A;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.pick-cake-and-slot {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55556;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.add-to-cart-on-the-website-or-or {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 382.33px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.frame-24 {
+  position: relative;
+  flex-shrink: 0;
+  margin-left: 1.252%;
+  --sxf-ml: 1.252%;
+  width: 415.33px;
+  height: 139.5px;
+  background: linear-gradient(rgba(249,243,223,0.6),rgba(249,243,223,0.6));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 7.81px;
+  padding: 17px 17px 17px 17px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.s-02-bake {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.33333;
+  letter-spacing: 0.08em;
+  text-align: left;
+  color: #876B3A;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.freshly-baked-to-order {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55556;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.every-cake-is-baked-on-the-day-o {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 382.33px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.frame-25 {
+  position: relative;
+  flex-shrink: 0;
+  margin-left: 1.252%;
+  --sxf-ml: 1.252%;
+  width: 415.33px;
+  height: 139.5px;
+  background: linear-gradient(rgba(249,243,223,0.6),rgba(249,243,223,0.6));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 7.81px;
+  padding: 17px 17px 17px 17px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.s-03-deliver {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.33333;
+  letter-spacing: 0.08em;
+  text-align: left;
+  color: #876B3A;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.right-to-your-door {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55556;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.delivered-daily-across-mangaluru {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 382.34px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.section-small-batch-sponges-rich {
+  position: relative;
+  flex-shrink: 0;
+  width: 1344px;
+  background: linear-gradient(rgba(255,201,203,0.25),rgba(255,201,203,0.25));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding-bottom: 33px;
+}
+
+.rich-chocolate-truffle-cake-slic {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 33px;
+  margin-left: 2.4554%;
+  --sxf-ml: 2.4554%;
+  width: 627px;
+  height: 256px;
+  border-radius: 8px 8px 8px 8px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  overflow: hidden;
+}
+
+.frame-26 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 87px;
+  margin-left: 1.7857%;
+  --sxf-ml: 1.7857%;
+  width: 627px;
+  height: 148px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 11.75px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.freshly-baked-made-to-order-2 {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.33333;
+  letter-spacing: 0.12em;
+  text-align: left;
+  color: #7E6436;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.small-batch-sponges-rich-ganache {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.nothing-sits-in-a-display-case-e {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: 627px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.section-celebrations-big-and-qui {
+  position: relative;
+  flex-shrink: 0;
+  height: 361.5px;
+  width: 1344px;
+  background: linear-gradient(rgba(255,255,255,1),rgba(255,255,255,1));
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 33px 33px 33px 33px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.frame-27 {
+  position: relative;
+  flex-shrink: 0;
+  height: 58px;
+  width: 1278px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 5.5px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.made-for-mangaluru {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.33333;
+  letter-spacing: 0.12em;
+  text-align: left;
+  color: #8C6F3C;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.celebrations-big-and-quiet {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.frame-28 {
+  position: relative;
+  flex-shrink: 0;
+  width: 1278px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.frame-28-g1 {
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.frame-29 {
+  position: relative;
+  flex-shrink: 0;
+  width: 631px;
+  height: 98.75px;
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 6.13px;
+  padding: 21px 21px 21px 21px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.birthdays-milestones {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55556;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.celebrations-deserve-planning-or-2 {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+  text-wrap: pretty;
+}
+
+.frame-30 {
+  position: relative;
+  flex-shrink: 0;
+  margin-left: 1.252%;
+  --sxf-ml: 1.252%;
+  width: 631px;
+  height: 98.75px;
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 6.13px;
+  padding: 21px 21px 21px 21px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.midnight-surprises {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55556;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.book-the-11-30-pm-12-am-midnight {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+  text-wrap: pretty;
+}
+
+.frame-28-g2 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.frame-31 {
+  position: relative;
+  flex-shrink: 0;
+  width: 631px;
+  height: 98.75px;
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 6.13px;
+  padding: 21px 21px 21px 21px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.family-gatherings {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55556;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.eggless-cakes-available-so-every {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+  text-wrap: pretty;
+}
+
+.frame-32 {
+  position: relative;
+  flex-shrink: 0;
+  margin-left: 1.252%;
+  --sxf-ml: 1.252%;
+  width: 631px;
+  height: 98.75px;
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: inset 0 0 0 1px rgba(230,219,192,1);
+  display: flex;
+  flex-direction: column;
+  gap: 6.13px;
+  padding: 21px 21px 21px 21px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.afternoon-evening-slots {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.55556;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.choose-from-our-available-delive {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.625;
+  text-align: left;
+  color: #7A4E4E;
+  white-space: pre;
+  text-wrap: pretty;
+}
+
+.section-a-home-bakery-built-arou {
+  position: relative;
+  flex-shrink: 0;
+  height: 306px;
+  width: 1344px;
+  background: linear-gradient(rgba(98,38,38,1),rgba(98,38,38,1));
+  border-radius: 12px 12px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px 40px 40px 40px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.frame-33 {
+  position: relative;
+  flex-shrink: 0;
+  height: 156px;
+  width: 1264px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.made-with-love {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Dancing Script", cursive, ui-sans-serif, sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.33333;
+  text-align: left;
+  color: #FFC9CB;
+  white-space: pre;
+}
+
+.a-home-bakery-built-around-your- {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Fraunces", ui-serif, Georgia, serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+  text-wrap: balance;
+}
+
+.from-direct-whatsapp-updates-to- {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  opacity: 0.85;
+  width: 577px;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+
+.frame-34 {
+  position: relative;
+  flex-shrink: 0;
+  width: 1264px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.link-7 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 5px;
+  width: 140.81px;
+  background: linear-gradient(rgba(249,243,223,1),rgba(249,243,223,1));
+  border-radius: 22px 22px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 12px;
+}
+
+.order-now-2 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 12px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.42857;
+  letter-spacing: 0.06em;
+  text-align: left;
+  color: #622626;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.link-8 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 4px;
+  margin-left: 0.9494%;
+  --sxf-ml: 0.9494%;
+  width: 216.3px;
+  border-radius: 23px 23px 23px 23px;
+  box-shadow: inset 0 0 0 1px rgba(249,243,223,0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 13px;
+}
+
+.order-on-whatsapp-2 {
+  position: relative;
+  flex-shrink: 0;
+  margin-top: 13px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.42857;
+  letter-spacing: 0.06em;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+  text-transform: uppercase;
+}
+
+.footer-contact {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  background: linear-gradient(rgba(98,38,38,1),rgba(98,38,38,1));
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.frame-35 {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  height: 215px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 40px 48px 40px 48px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.frame-36 {
+  position: relative;
+  flex-shrink: 0;
+  height: 95px;
+  width: 1344px;
+  border-radius: 0px 0px 0px 0px;
+  box-shadow: inset 0px -1px 0 0 rgba(249,243,223,0.2);
+  display: flex;
+  flex-direction: row;
+  gap: 589.89px;
+  padding: 0px 0px 33px 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.frame-37 {
+  position: relative;
+  flex-shrink: 0;
+  width: 550.77px;
+  height: 62px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.crumb-cocoa-2 {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "Dancing Script", cursive, ui-sans-serif, sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+}
+
+.delivering-daily-10-am-9-pm-acro {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  opacity: 0.8;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.42857;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+  text-wrap: pretty;
+}
+
+.frame-38 {
+  position: relative;
+  flex-shrink: 0;
+  width: 203.34px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.link-9 {
+  position: relative;
+  flex-shrink: 0;
+  width: 95.48px;
+  height: 44px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 0px 0px 0px 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.icon-9 {
+  position: relative;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  overflow: visible;
+}
+
+.whatsapp {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.42857;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+}
+
+.link-10 {
+  position: relative;
+  flex-shrink: 0;
+  margin-left: 7.8686%;
+  --sxf-ml: 7.8686%;
+  width: 91.86px;
+  height: 44px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 0px 0px 0px 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.icon-10 {
+  position: relative;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  overflow: visible;
+}
+
+.instagram {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.42857;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+}
+
+.frame-39 {
+  position: relative;
+  flex-shrink: 0;
+  height: 40px;
+  width: 1344px;
+  border-radius: 0px 0px 0px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 967.52px;
+  padding: 24px 0px 0px 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.s-2026-crumb-cocoa-all-rights-rese {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  opacity: 0.75;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.33333;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+  text-wrap: pretty;
+}
+
+.upi-and-cards-accepted {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 0px 0px 0px 0px;
+  opacity: 0.75;
+  width: max-content;
+  margin: 0;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.33333;
+  text-align: left;
+  color: #F9F3DF;
+  white-space: pre;
+  text-wrap: pretty;
+}
+
+@property --sxf-ml {
+  syntax: '<length-percentage>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+.s-06-order-confirmed {
+  position: relative;
+  left: auto;
+  top: auto;
+  width: 100%;
+  max-width: 1440px;
+}
+
+@media (max-width: 767.98px) {
+  .s-06-order-confirmed, .s-06-order-confirmed * {
+    max-width: calc(100% - var(--sxf-ml, 0px));
+    min-width: 0;
+  }
+  .s-06-order-confirmed :is(p, h1, h2, h3, h4, h5, h6, li, blockquote, label) {
+    white-space: pre-wrap !important;
+    overflow-wrap: break-word;
+    height: auto !important;
+  }
+  .s-06-order-confirmed img:not([style*="contain"]) {
+    object-fit: cover !important;
+  }
+  .link, .primary, .frame-3, .order-on-whatsapp, .frame-7, .frame-11, .frame-12, .copy-order-id, .frame-13, .frame-14, .frame-15, .frame-16, .frame-17, .frame-19, .link-4, .order-assistance, .link-6, .link-9, .link-10, .frame-39 {
+    flex-wrap: wrap;
+  }
+  .frame {
+    height: auto !important;
+    min-height: 2895px;
+  }
+  .header {
+    height: auto !important;
+    min-height: 81px;
+  }
+  .frame-2 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .frame-2 > * {
+    width: auto !important;
+    flex: none !important;
+  }
+  .frame-2 {
+    height: auto !important;
+    min-height: 80px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    gap: 24px !important;
+  }
+  .link {
+    height: auto !important;
+    min-height: 48px;
+  }
+  .primary {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-2 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .frame-3 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .order-on-whatsapp {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .cart-0-items {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .icon-3 {
+    left: 27.2727% !important;
+    --sxf-ml: 27.2727%;
+  }
+  .frame-4 {
+    left: 61.3636% !important;
+    --sxf-ml: 61.3636%;
+  }
+  .frame-4 {
+    height: auto !important;
+    min-height: 20px;
+  }
+  .link-3 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .main {
+    height: auto !important;
+    min-height: 2599px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-5 {
+    height: auto !important;
+    min-height: 1162px;
+  }
+  .section-order-confirmed {
+    height: auto !important;
+    min-height: 722px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-6 {
+    height: auto !important;
+    min-height: 241px;
+  }
+  .frame-7 {
+    height: auto !important;
+    min-height: 64px;
+  }
+  .frame-8 {
+    height: auto !important;
+    min-height: 128px;
+  }
+  .order-confirmed {
+    font-size: 30px;
+  }
+  .frame-9 {
+    height: auto !important;
+    min-height: 315px;
+  }
+  .frame-10 {
+    height: auto !important;
+    min-height: 266px;
+  }
+  .frame-11 {
+    height: auto !important;
+    min-height: 54px;
+    gap: 24px !important;
+  }
+  .frame-12 {
+    height: auto !important;
+    min-height: 26px;
+  }
+  .copy-order-id {
+    height: auto !important;
+    min-height: 26px;
+  }
+  .frame-13 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-14 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-15 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-16 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-17 {
+    height: auto !important;
+    min-height: 24px;
+  }
+  .frame-18 {
+    height: auto !important;
+    min-height: 8px;
+  }
+  .frame-19 {
+    height: auto !important;
+    min-height: 84px;
+  }
+  .link-4 {
+    height: auto !important;
+    min-height: 48px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .link-5 {
+    height: auto !important;
+    min-height: 52px;
+  }
+  .section-freshly-baked-for-your-s {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .section-freshly-baked-for-your-s > * {
+    width: auto !important;
+    flex: none !important;
+  }
+  .section-freshly-baked-for-your-s {
+    height: auto !important;
+    min-height: 290px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-20 {
+    height: auto !important;
+    min-height: 116px;
+  }
+  .order-assistance {
+    height: auto !important;
+    min-height: 86px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .link-6 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .section-how-every-order-comes-to {
+    height: auto !important;
+    min-height: 287.5px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-21 {
+    height: auto !important;
+    min-height: 58px;
+  }
+  .frame-22 {
+    flex-direction: column;
+  }
+  .frame-22 > * {
+    margin-left: 0 !important;
+  }
+  .frame-22 > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .frame-22 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .frame-23 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .frame-24 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .frame-25 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .section-small-batch-sponges-rich {
+    flex-direction: column;
+  }
+  .section-small-batch-sponges-rich > * {
+    margin-left: 0 !important;
+  }
+  .section-small-batch-sponges-rich > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .section-small-batch-sponges-rich {
+    height: auto !important;
+    min-height: 322px;
+  }
+  .frame-26 {
+    height: auto !important;
+    min-height: 148px;
+  }
+  .section-celebrations-big-and-qui {
+    height: auto !important;
+    min-height: 361.5px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-27 {
+    height: auto !important;
+    min-height: 58px;
+  }
+  .frame-28 {
+    height: auto !important;
+    min-height: 213.5px;
+  }
+  .frame-28-g1 {
+    flex-direction: column;
+  }
+  .frame-28-g1 > * {
+    margin-left: 0 !important;
+  }
+  .frame-28-g1 > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .frame-29 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .frame-30 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .frame-28-g2 {
+    flex-direction: column;
+  }
+  .frame-28-g2 > * {
+    margin-left: 0 !important;
+  }
+  .frame-28-g2 > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .frame-31 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .frame-32 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .section-a-home-bakery-built-arou {
+    height: auto !important;
+    min-height: 306px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-33 {
+    height: auto !important;
+    min-height: 156px;
+  }
+  .frame-34 {
+    flex-wrap: wrap;
+  }
+  .frame-34 {
+    height: auto !important;
+    min-height: 50px;
+  }
+  .link-7 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-8 {
+    height: auto !important;
+    min-height: 46px;
+  }
+  .footer-contact {
+    height: auto !important;
+    min-height: 215px;
+  }
+  .frame-35 {
+    height: auto !important;
+    min-height: 215px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-36 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .frame-36 > * {
+    width: auto !important;
+    flex: none !important;
+  }
+  .frame-36 {
+    height: auto !important;
+    min-height: 95px;
+    gap: 24px !important;
+  }
+  .frame-37 {
+    height: auto !important;
+    min-height: 62px;
+  }
+  .frame-38 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-9 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-10 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .frame-39 {
+    height: auto !important;
+    min-height: 40px;
+    gap: 24px !important;
+  }
+}
+</style>
+<style data-sxf-fix="links-layout">
+/* Added by local fix: links + 768–1439px layout. Desktop (1440px+) is unchanged. */
+a[href] { cursor: pointer; }
+
+@media (max-width: 1439.98px) {
+  .sxf-scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  /* shrink to fit, minus the element's own left offset (SketchXFlow stores it in --sxf-ml).
+     ':root:not(#sxf-none) body' only raises specificity above the export's own max-width:100% rules. */
+  :root:not(#sxf-none) body *:not(.sxf-scroll-x *) { max-width: calc(100% - var(--sxf-ml, 0px)) !important; min-width: 0; }
+  :root:not(#sxf-none) body :is(div, form, section, article, aside, header, footer, nav, ul, ol) { flex-wrap: wrap; }
+  :root:not(#sxf-none) body :is(.s-06-order-confirmed, .frame, .header, .link-2, .frame-4, .link-3, .main, .frame-5, .section-order-confirmed, .frame-6, .frame-8, .frame-9, .frame-10, .link-5, .frame-20, .section-how-every-order-comes-to, .frame-21, .frame-23, .frame-24, .frame-25, .frame-26, .section-celebrations-big-and-qui, .frame-27, .frame-28, .frame-29, .frame-30, .frame-31, .frame-32, .section-a-home-bakery-built-arou, .frame-33, .link-7, .link-8, .footer-contact, .frame-35, .frame-37) { flex-wrap: nowrap; }
+  
+  :root:not(#sxf-none) body .link { height: auto !important; min-height: 48px; }
+  :root:not(#sxf-none) body .frame-3 { height: auto !important; min-height: 44px; }
+  :root:not(#sxf-none) body .frame-5 { height: auto !important; min-height: 1162px; }
+  :root:not(#sxf-none) body .frame-6 { height: auto !important; min-height: 241px; }
+  :root:not(#sxf-none) body .frame-10 { height: auto !important; min-height: 266px; }
+  :root:not(#sxf-none) body .frame-13 { height: auto !important; min-height: 53px; }
+  :root:not(#sxf-none) body .frame-15 { height: auto !important; min-height: 53px; }
+  :root:not(#sxf-none) body .frame-19 { height: auto !important; min-height: 84px; }
+  :root:not(#sxf-none) body .section-freshly-baked-for-your-s { height: auto !important; min-height: 290px; }
+  :root:not(#sxf-none) body .frame-20 { height: auto !important; min-height: 116px; }
+  :root:not(#sxf-none) body .section-how-every-order-comes-to { height: auto !important; min-height: 287.5px; }
+  :root:not(#sxf-none) body .frame-27 { height: auto !important; min-height: 58px; }
+  :root:not(#sxf-none) body .frame-30 { height: auto !important; min-height: 98.75px; }
+  :root:not(#sxf-none) body .frame-31 { height: auto !important; min-height: 98.75px; }
+  :root:not(#sxf-none) body .section-a-home-bakery-built-arou { height: auto !important; min-height: 306px; }
+  :root:not(#sxf-none) body .frame-36 { height: auto !important; min-height: 95px; }
+  :root:not(#sxf-none) body .link-10 { height: auto !important; min-height: 44px; }
+  :root:not(#sxf-none) body :is(.link, .frame-3, .frame-13, .frame-15, .frame-19, .section-freshly-baked-for-your-s, .frame-36, .link-10) { row-gap: min(24px, var(--sxf-row-gap, 24px)); }
+  :root:not(#sxf-none) body :is(p, h1, h2, h3, h4, h5, h6, li, blockquote, label) { white-space: pre-wrap !important; overflow-wrap: break-word; }
+  body img:not([style*="contain"]) { object-fit: cover; }
+}
+@media (min-width: 768px) and (max-width: 1439.98px) {
+  .s-06-order-confirmed, .s-06-order-confirmed * {
+    max-width: calc(100% - var(--sxf-ml, 0px));
+    min-width: 0;
+  }
+  .s-06-order-confirmed :is(p, h1, h2, h3, h4, h5, h6, li, blockquote, label) {
+    white-space: pre-wrap !important;
+    overflow-wrap: break-word;
+    height: auto !important;
+  }
+  .s-06-order-confirmed img:not([style*="contain"]) {
+    object-fit: cover !important;
+  }
+  .link, .primary, .frame-3, .order-on-whatsapp, .frame-7, .frame-11, .frame-12, .copy-order-id, .frame-13, .frame-14, .frame-15, .frame-16, .frame-17, .frame-19, .link-4, .order-assistance, .link-6, .link-9, .link-10, .frame-39 {
+    flex-wrap: wrap;
+  }
+  .frame {
+    height: auto !important;
+    min-height: 2895px;
+  }
+  .header {
+    height: auto !important;
+    min-height: 81px;
+  }
+  .frame-2 {
+    height: auto !important;
+    min-height: 80px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    gap: 24px !important;
+  }
+  .link {
+    height: auto !important;
+    min-height: 48px;
+  }
+  .primary {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-2 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .frame-3 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .order-on-whatsapp {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .cart-0-items {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .icon-3 {
+    left: 27.2727% !important;
+    --sxf-ml: 27.2727%;
+  }
+  .frame-4 {
+    left: 61.3636% !important;
+    --sxf-ml: 61.3636%;
+  }
+  .frame-4 {
+    height: auto !important;
+    min-height: 20px;
+  }
+  .link-3 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .main {
+    height: auto !important;
+    min-height: 2599px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-5 {
+    height: auto !important;
+    min-height: 1162px;
+  }
+  .section-order-confirmed {
+    height: auto !important;
+    min-height: 722px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-6 {
+    height: auto !important;
+    min-height: 241px;
+  }
+  .frame-7 {
+    height: auto !important;
+    min-height: 64px;
+  }
+  .frame-8 {
+    height: auto !important;
+    min-height: 128px;
+  }
+  .order-confirmed {
+    font-size: 30px;
+  }
+  .frame-9 {
+    height: auto !important;
+    min-height: 315px;
+  }
+  .frame-10 {
+    height: auto !important;
+    min-height: 266px;
+  }
+  .frame-11 {
+    height: auto !important;
+    min-height: 54px;
+    gap: 24px !important;
+  }
+  .frame-12 {
+    height: auto !important;
+    min-height: 26px;
+  }
+  .copy-order-id {
+    height: auto !important;
+    min-height: 26px;
+  }
+  .frame-13 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-14 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-15 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-16 {
+    height: auto !important;
+    min-height: 53px;
+    gap: 24px !important;
+  }
+  .frame-17 {
+    height: auto !important;
+    min-height: 24px;
+  }
+  .frame-18 {
+    height: auto !important;
+    min-height: 8px;
+  }
+  .frame-19 {
+    height: auto !important;
+    min-height: 84px;
+  }
+  .link-4 {
+    height: auto !important;
+    min-height: 48px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .link-5 {
+    height: auto !important;
+    min-height: 52px;
+  }
+  .section-freshly-baked-for-your-s {
+    height: auto !important;
+    min-height: 290px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-20 {
+    height: auto !important;
+    min-height: 116px;
+  }
+  .order-assistance {
+    height: auto !important;
+    min-height: 86px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .link-6 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .section-how-every-order-comes-to {
+    height: auto !important;
+    min-height: 287.5px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-21 {
+    height: auto !important;
+    min-height: 58px;
+  }
+  .frame-22 > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .frame-22 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .frame-23 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .frame-24 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .frame-25 {
+    height: auto !important;
+    min-height: 139.5px;
+  }
+  .section-small-batch-sponges-rich > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .section-small-batch-sponges-rich {
+    height: auto !important;
+    min-height: 322px;
+  }
+  .frame-26 {
+    height: auto !important;
+    min-height: 148px;
+  }
+  .section-celebrations-big-and-qui {
+    height: auto !important;
+    min-height: 361.5px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-27 {
+    height: auto !important;
+    min-height: 58px;
+  }
+  .frame-28 {
+    height: auto !important;
+    min-height: 213.5px;
+  }
+  .frame-28-g1 > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .frame-29 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .frame-30 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .frame-28-g2 > :not(p, h1, h2, h3, h4, h5, h6, span, a:not([data-sxf]), label, li) {
+    width: 100% !important;
+  }
+  .frame-31 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .frame-32 {
+    height: auto !important;
+    min-height: 98.75px;
+  }
+  .section-a-home-bakery-built-arou {
+    height: auto !important;
+    min-height: 306px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-33 {
+    height: auto !important;
+    min-height: 156px;
+  }
+  .frame-34 {
+    flex-wrap: wrap;
+  }
+  .frame-34 {
+    height: auto !important;
+    min-height: 50px;
+  }
+  .link-7 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-8 {
+    height: auto !important;
+    min-height: 46px;
+  }
+  .footer-contact {
+    height: auto !important;
+    min-height: 215px;
+  }
+  .frame-35 {
+    height: auto !important;
+    min-height: 215px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .frame-36 {
+    height: auto !important;
+    min-height: 95px;
+    gap: 24px !important;
+  }
+  .frame-37 {
+    height: auto !important;
+    min-height: 62px;
+  }
+  .frame-38 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-9 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .link-10 {
+    height: auto !important;
+    min-height: 44px;
+  }
+  .frame-39 {
+    height: auto !important;
+    min-height: 40px;
+    gap: 24px !important;
+  }
+}
+</style></head>
+<body>
+<main class="page">
+    <div class="s-06-order-confirmed">
+      <div class="frame">
+        <div class="header">
+          <div class="frame-2">
+            <a class="link" href="home" data-sxf="">
+              <svg class="icon" width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M20.267 26.667L20.267 40.533C20.267 43.733 26.667 43.733 26.667 40.533L26.667 26.667M18.133 26.667L28.8 26.667M23.467 26.667L23.467 3.2M21.333 26.667C17.066 16 18.134 3.2 23.467 3.2C28.8 3.2 29.867 16 25.6 26.667M19.2 26.667C11.733 14.934 13.867 2.133 23.467 2.133C33.067 2.133 35.2 14.934 27.733 26.667M21.333 42.667C21.333 45.867 25.6 45.867 25.6 42.667" fill="none" fill-rule="evenodd" stroke="rgba(98,38,38,1)" stroke-width="2.005" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+              <h2 class="crumb-cocoa">Crumb &amp; Cocoa</h2>
+            </a>
+            <div class="primary">
+              <a class="link-2" href="home" data-sxf="">
+                <p class="home">Home</p>
+              </a>
+            </div>
+            <div class="frame-3">
+              <a class="order-on-whatsapp" href="https://wa.me/" data-sxf="" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+                <svg class="icon-2" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6.583 16.667C9.869 18.353 13.893 17.395 16.068 14.41C18.243 11.425 17.921 7.301 15.31 4.69C12.699 2.079 8.575 1.757 5.59 3.932C2.605 6.107 1.647 10.131 3.333 13.417L1.667 18.333Z" fill="none" fill-rule="evenodd" stroke="rgba(98,38,38,1)" stroke-width="1.667" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+              </a>
+              <a class="cart-0-items" href="04-cart" data-sxf="" aria-label="Cart">
+                <svg class="icon-3" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 1.667L2.5 5L2.5 16.667C2.5 17.587 3.247 18.333 4.167 18.333L15.833 18.333C16.753 18.333 17.5 17.587 17.5 16.667L17.5 5L15 1.667ZM2.5 5L17.5 5M13.333 8.333C13.333 10.174 11.841 11.667 10 11.667C8.159 11.667 6.667 10.174 6.667 8.333" fill="none" fill-rule="evenodd" stroke="rgba(98,38,38,1)" stroke-width="1.667" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+                <div class="frame-4">
+                  <p class="s-0">0</p>
+                </div>
+              </a>
+              <a class="link-3" href="02-menu" data-sxf="">
+                <p class="order-now">Order Now</p>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="main">
+          <div class="frame-5">
+            <div class="section-order-confirmed">
+              <div class="frame-6">
+                <div class="frame-7">
+                  <svg class="icon-4" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M26.667 8L12 22.667L5.333 16" fill="none" fill-rule="evenodd" stroke="rgba(46,111,64,1)" stroke-width="2.667" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+                </div>
+                <div class="frame-8">
+                  <p class="freshly-baked-made-to-order">Freshly baked, made to order</p>
+                  <h1 class="order-confirmed">Order Confirmed</h1>
+                  <p class="thank-you-for-ordering-with-crum">Thank you for ordering with Crumb &amp; Cocoa. Updates will come on WhatsApp.</p>
+                </div>
+              </div>
+              <div class="frame-9">
+                <div class="frame-10">
+                  <div class="frame-11">
+                    <p class="order-id">Order ID</p>
+                    <div class="frame-12">
+                      <p class="cc-2026-4819">CC-2026-4819</p>
+                      <div class="copy-order-id">
+                        <svg class="icon-5" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M5.833 4.667L11.667 4.667C12.311 4.667 12.833 5.189 12.833 5.833L12.833 11.667C12.833 12.311 12.311 12.833 11.667 12.833L5.833 12.833C5.189 12.833 4.667 12.311 4.667 11.667L4.667 5.833C4.667 5.189 5.189 4.667 5.833 4.667ZM2.333 9.333C1.691 9.333 1.167 8.809 1.167 8.167L1.167 2.333C1.167 1.691 1.691 1.167 2.333 1.167L8.167 1.167C8.809 1.167 9.333 1.691 9.333 2.333" fill="none" fill-rule="evenodd" stroke="rgba(122,78,78,1)" stroke-width="1.167" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+                        <p class="copy">Copy</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="frame-13">
+                    <p class="delivery-slot">Delivery slot</p>
+                    <p class="scheduled-delivery">Scheduled delivery</p>
+                  </div>
+                  <div class="frame-14">
+                    <p class="item">Item</p>
+                    <p class="belgian-chocolate-truffle-1-kg-e">Belgian Chocolate Truffle · 1 kg · Eggless</p>
+                  </div>
+                  <div class="frame-15">
+                    <p class="delivery-area">Delivery area</p>
+                    <p class="mangaluru">Mangaluru</p>
+                  </div>
+                  <div class="frame-16">
+                    <p class="payment">Payment</p>
+                    <div class="frame-17">
+                      <div class="frame-18"></div>
+                      <p class="paid-via-upi">Paid via UPI</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="frame-19">
+                <a class="link-4" href="https://wa.me/" data-sxf="" target="_blank" rel="noopener">
+                  <svg class="icon-6" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5.267 13.333C7.896 14.681 11.115 13.916 12.855 11.528C14.595 9.14 14.337 5.841 12.248 3.752C10.159 1.663 6.86 1.405 4.472 3.145C2.084 4.885 1.319 8.104 2.667 10.733L1.333 14.667Z" fill="none" fill-rule="evenodd" stroke="rgba(249,243,223,1)" stroke-width="1.333" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+                  <p class="track-on-whatsapp">Track on WhatsApp</p>
+                </a>
+                <a class="link-5" href="home" data-sxf="">
+                  <p class="back-to-home">Back to Home</p>
+                </a>
+              </div>
+            </div>
+            <div class="section-freshly-baked-for-your-s">
+              <img class="icon-7" src="/api/bench/assets/7139aa6a8f980bc81174c8b5d375aed2e3b8a0107a313ae35468e416c1a1b63e?t=2112339228.jbxbvWou6K-ImO9arJOBvVXT" alt="" style="object-fit:fill">
+              <div class="frame-20">
+                <h2 class="freshly-baked-for-your-slot">Freshly baked for your slot</h2>
+                <p class="your-cake-is-baked-fresh-on-the-">Your cake is baked fresh on the day of delivery. We will message you on WhatsApp when it leaves our kitchen for your chosen slot.</p>
+              </div>
+            </div>
+            <div class="order-assistance">
+              <p class="celebrations-deserve-planning-or">Celebrations deserve planning: order 1 day in advance. Need to update your cake message or delivery note?</p>
+              <a class="link-6" href="https://wa.me/" data-sxf="" target="_blank" rel="noopener">
+                <p class="message-us-on-whatsapp">Message us on WhatsApp</p>
+                <svg class="icon-8" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.333 8L12.667 8M8 3.333L12.667 8L8 12.667" fill="none" fill-rule="evenodd" stroke="rgba(98,38,38,1)" stroke-width="1.333" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+              </a>
+            </div>
+          </div>
+          <div class="section-how-every-order-comes-to">
+            <div class="frame-21">
+              <p class="simple-ordering">Simple ordering</p>
+              <h2 class="how-every-order-comes-together">How every order comes together</h2>
+            </div>
+            <div class="frame-22">
+              <div class="frame-23">
+                <p class="s-01-choose">01 · Choose</p>
+                <p class="pick-cake-and-slot">Pick cake and slot</p>
+                <p class="add-to-cart-on-the-website-or-or">Add to cart on the website or order on WhatsApp. Order by 6 PM for next-day delivery.</p>
+              </div>
+              <div class="frame-24">
+                <p class="s-02-bake">02 · Bake</p>
+                <p class="freshly-baked-to-order">Freshly baked to order</p>
+                <p class="every-cake-is-baked-on-the-day-o">Every cake is baked on the day of delivery, with eggless options available across the menu.</p>
+              </div>
+              <div class="frame-25">
+                <p class="s-03-deliver">03 · Deliver</p>
+                <p class="right-to-your-door">Right to your door</p>
+                <p class="delivered-daily-across-mangaluru">Delivered daily across Mangaluru between 10 AM and 9 PM, plus a midnight slot.</p>
+              </div>
+            </div>
+          </div>
+          <div class="section-small-batch-sponges-rich">
+            <img class="rich-chocolate-truffle-cake-slic" src="https://storage.googleapis.com/sketchxflow-html-assets/html-images/a59e2357/048b46e37b360f97d90efcec.png" alt="" style="object-fit:cover">
+            <div class="frame-26">
+              <p class="freshly-baked-made-to-order-2">Freshly baked, made to order</p>
+              <h2 class="small-batch-sponges-rich-ganache">Small-batch sponges, rich ganache</h2>
+              <p class="nothing-sits-in-a-display-case-e">Nothing sits in a display case. Each sponge is mixed, baked, and frosted specifically for your chosen delivery window, with eggless recipes crafted for the same tender crumb.</p>
+            </div>
+          </div>
+          <div class="section-celebrations-big-and-qui">
+            <div class="frame-27">
+              <p class="made-for-mangaluru">Made for Mangaluru</p>
+              <h2 class="celebrations-big-and-quiet">Celebrations big and quiet</h2>
+            </div>
+            <div class="frame-28">
+              <div class="frame-28-g1">
+                <div class="frame-29">
+                  <p class="birthdays-milestones">Birthdays &amp; milestones</p>
+                  <p class="celebrations-deserve-planning-or-2">Celebrations deserve planning: order 1 day in advance, or allow 2 days for custom cakes.</p>
+                </div>
+                <div class="frame-30">
+                  <p class="midnight-surprises">Midnight surprises</p>
+                  <p class="book-the-11-30-pm-12-am-midnight">Book the 11:30 PM – 12 AM midnight delivery slot to start a birthday right on time.</p>
+                </div>
+              </div>
+              <div class="frame-28-g2">
+                <div class="frame-31">
+                  <p class="family-gatherings">Family gatherings</p>
+                  <p class="eggless-cakes-available-so-every">Eggless cakes available so everyone at the table can share the same dessert.</p>
+                </div>
+                <div class="frame-32">
+                  <p class="afternoon-evening-slots">Afternoon &amp; evening slots</p>
+                  <p class="choose-from-our-available-delive">Choose from our available delivery windows to match your schedule.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="section-a-home-bakery-built-arou">
+            <div class="frame-33">
+              <h2 class="made-with-love">Made with love</h2>
+              <h2 class="a-home-bakery-built-around-your-">A home bakery built around your timing</h2>
+              <p class="from-direct-whatsapp-updates-to-">From direct WhatsApp updates to clear delivery windows across Mangaluru, every detail is handled in our own kitchen so your cake arrives fresh and ready for the table.</p>
+            </div>
+            <div class="frame-34">
+              <a class="link-7" href="02-menu" data-sxf="">
+                <p class="order-now-2">Order Now</p>
+              </a>
+              <div class="link-8">
+                <a class="order-on-whatsapp-2" href="https://wa.me/" data-sxf="" target="_blank" rel="noopener">Order on WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <div class="frame-35">
+            <div class="frame-36">
+              <div class="frame-37">
+                <h2 class="crumb-cocoa-2">Crumb &amp; Cocoa</h2>
+                <p class="delivering-daily-10-am-9-pm-acro">Delivering daily 10 AM – 9 PM across Mangaluru · Order by 6 PM for next-day delivery</p>
+              </div>
+              <div class="frame-38">
+                <a class="link-9" href="https://wa.me/" data-sxf="" target="_blank" rel="noopener">
+                  <svg class="icon-9" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5.267 13.333C7.896 14.681 11.115 13.916 12.855 11.528C14.595 9.14 14.337 5.841 12.248 3.752C10.159 1.663 6.86 1.405 4.472 3.145C2.084 4.885 1.319 8.104 2.667 10.733L1.333 14.667Z" fill="none" fill-rule="evenodd" stroke="rgba(249,243,223,1)" stroke-width="1.333" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+                  <p class="whatsapp">WhatsApp</p>
+                </a>
+                <a class="link-10" href="https://instagram.com/crumbandcocoa" data-sxf="" target="_blank" rel="noopener">
+                  <svg class="icon-10" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.442C10.136 1.442 10.389 1.45 11.233 1.489C13.401 1.588 14.414 2.616 14.513 4.768C14.552 5.611 14.559 5.865 14.559 8.001C14.559 10.138 14.551 10.39 14.513 11.233C14.414 13.383 13.403 14.414 11.233 14.513C10.389 14.552 10.137 14.559 8 14.559C5.864 14.559 5.61 14.552 4.767 14.513C2.594 14.414 1.587 13.38 1.488 11.233C1.449 10.39 1.441 10.137 1.441 8C1.441 5.864 1.45 5.611 1.488 4.767C1.587 2.616 2.597 1.587 4.767 1.488C5.611 1.45 5.864 1.442 8 1.442ZM8 0C5.827 0 5.555 0.009 4.702 0.048C1.797 0.181 0.182 1.793 0.049 4.701C0.01 5.555 0 5.827 0 8C0 10.173 0.009 10.446 0.048 11.299C0.181 14.204 1.793 15.819 4.701 15.952C5.555 15.991 5.827 16 8 16C10.173 16 10.446 15.991 11.299 15.952C14.202 15.819 15.82 14.207 15.951 11.299C15.99 10.446 16 10.173 16 8C16 5.827 15.991 5.555 15.952 4.702C15.821 1.799 14.207 0.182 11.299 0.049C10.445 0.01 10.173 0 8 0ZM8 3.892C5.731 3.892 3.892 5.731 3.892 8C3.892 10.269 5.731 12.109 8 12.109C10.269 12.109 12.108 10.269 12.108 8C12.108 5.731 10.269 3.892 8 3.892ZM8 10.667C6.527 10.667 5.333 9.473 5.333 8C5.333 6.527 6.527 5.333 8 5.333C9.473 5.333 10.667 6.527 10.667 8C10.667 9.473 9.473 10.667 8 10.667ZM12.271 2.77C11.74 2.77 11.31 3.2 11.31 3.73C11.31 4.26 11.74 4.69 12.271 4.69C12.801 4.69 13.23 4.26 13.23 3.73C13.23 3.2 12.801 2.77 12.271 2.77Z" fill="rgba(249,243,223,1)" fill-rule="evenodd" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4"></path></svg>
+                  <p class="instagram">Instagram</p>
+                </a>
+              </div>
+            </div>
+            <div class="frame-39">
+              <p class="s-2026-crumb-cocoa-all-rights-rese">© 2026 Crumb &amp; Cocoa. All rights reserved.</p>
+              <p class="upi-and-cards-accepted">UPI and cards accepted</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</main>
+
+
+
+</body></html>
