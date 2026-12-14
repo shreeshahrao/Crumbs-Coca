@@ -46,8 +46,9 @@
     get(key, fallback) {
       try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch (_) { return fallback; }
     },
+    // Returns false when the browser blocks storage (some private modes), so callers can say so.
     set(key, value) {
-      try { localStorage.setItem(key, JSON.stringify(value)); } catch (_) { /* storage unavailable */ }
+      try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (_) { return false; }
     },
   };
 
@@ -60,13 +61,13 @@
     items() {
       return store.get(CART_KEY, []).filter(i => product(i.productId) && product(i.productId).options[i.option]);
     },
-    save(items) { store.set(CART_KEY, items); updateBadge(); },
+    save(items) { const ok = store.set(CART_KEY, items); updateBadge(); return ok; },
     add(productId, option, style, qty = 1) {
       const items = cart.items();
       const hit = items.find(i => i.productId === productId && i.option === option && i.style === style);
       if (hit) hit.qty = Math.min(hit.qty + qty, 20);
       else items.push({ key: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), productId, option, style, qty, message: '' });
-      cart.save(items);
+      return cart.save(items);
     },
     update(key, patch) {
       const items = cart.items().map(i => (i.key === key ? { ...i, ...patch } : i)).filter(i => i.qty > 0);
@@ -183,11 +184,11 @@
         <p class="small" style="margin-top:12px;max-width:34ch">Home bakery in Mangaluru. Custom cakes, cupcakes and brownies — freshly baked, made to order.</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h2 class="footer-h">Explore</h2>
         <ul>${NAV.slice(1).map(n => `<li><a href="${n.href}">${n.label}</a></li>`).join('')}<li><a href="policies.html">Policies</a></li></ul>
       </div>
       <div>
-        <h4>Delivery</h4>
+        <h2 class="footer-h">Delivery</h2>
         <ul>
           <li>Daily 10 AM – 9 PM</li>
           <li>Midnight slot 11:30 PM – 12 AM</li>
@@ -196,7 +197,7 @@
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h2 class="footer-h">Contact</h2>
         <ul>${contact}<li>${esc(C.area)}</li></ul>
       </div>
     </div>
@@ -254,8 +255,12 @@
       card.addEventListener('change', refresh);
       card.querySelector('[data-add]').addEventListener('click', () => {
         const { option, style } = sel();
-        cart.add(p.id, option, style);
-        toast(`Added ${esc(p.name)} (${p.options[option].label}) to your cart <a href="cart.html">View cart</a>`);
+        if (cart.add(p.id, option, style)) {
+          toast(`Added ${esc(p.name)} (${p.options[option].label}) to your cart <a href="cart.html">View cart</a>`);
+        } else {
+          const wa = waLink(`Hi ${C.name}! I'd like to order ${p.name} (${p.options[option].label}, ${style}).`);
+          toast(`Your browser is blocking the cart. <a href="${wa}" target="_blank" rel="noopener">Order on WhatsApp</a>`);
+        }
       });
       refresh();
     });

@@ -25,7 +25,7 @@
   document.getElementById('chosen-slot').textContent = slotText(d);
   document.getElementById('chosen-area').textContent = t.area.label;
   document.getElementById('mini-list').innerHTML = lines.map(l => `
-    <li><img src="${l.product.img}" alt="" width="56" height="56"><span><strong>${esc(l.product.name)}</strong><span class="muted small">${esc(l.optionLabel)} · ${esc(l.style)} · Qty ${l.qty}</span></span><span>${inr(l.total)}</span></li>`).join('');
+    <li><img src="${l.product.img.replace("/web/", "/thumb/")}" alt="" width="56" height="56"><span><strong>${esc(l.product.name)}</strong><span class="muted small">${esc(l.optionLabel)} · ${esc(l.style)} · Qty ${l.qty}</span></span><span>${inr(l.total)}</span></li>`).join('');
   document.getElementById('summary').innerHTML = summaryHtml(t, lines);
   document.getElementById('place-btn').textContent = `Place order · ${inr(t.total)}${t.feeKnown ? '' : '*'}`;
 

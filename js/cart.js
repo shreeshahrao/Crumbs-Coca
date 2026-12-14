@@ -44,7 +44,7 @@
     document.getElementById('item-count').textContent = `${n} item${n === 1 ? '' : 's'}`;
     list.innerHTML = lines.map(l => `
       <li class="cart-item" data-key="${l.key}">
-        <img src="${l.product.img}" alt="${esc(l.product.alt)}" width="120" height="120" loading="lazy">
+        <img src="${l.product.img.replace("/web/", "/thumb/")}" alt="${esc(l.product.alt)}" width="120" height="120" loading="lazy">
         <div class="cart-item-body">
           <div class="row-between">
             <h3>${esc(l.product.name)} <span class="tag">${esc(l.style)}</span></h3>
