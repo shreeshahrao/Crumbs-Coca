@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — Celebration Cakes by Crumb &amp; Cocoa, Mangaluru</title>
+<meta name="description" content="Birthday, anniversary, baby shower, festival and corporate cakes we've baked in Mangaluru. Order a similar design in your flavour, weight and eggless option.">
+<meta property="og:title" content="Gallery — Crumb &amp; Cocoa">
+<meta property="og:image" content="images/image-30.png">
+<meta name="theme-color" content="#622626">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="gallery">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Home bakery · Mangaluru</span>
+        <h1>Gallery</h1>
+        <p class="lead">Browse our recent celebration cakes across Mangaluru — every design can be customised in your preferred flavour, weight and eggless option.</p>
+        <div class="chips" style="margin-top:16px"><span class="tag">Delivering daily 10 AM – 9 PM</span><span class="tag">Order by 6 PM for next-day delivery</span></div>
+      </div>
+      <img src="images/image-4.svg" alt="" width="256" height="256" class="head-art">
+    </div>
+  </section>
+
+  <section class="section" id="occasions">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:16px">
+        <div><h2>Cakes by occasion</h2><p class="muted" style="margin:0">Pick an occasion, then order a similar design on WhatsApp or customise it.</p></div>
+      </div>
+      <div class="chips chips-scroll" id="filters" role="group" aria-label="Filter by occasion" style="margin-bottom:28px"></div>
+      <p class="sr-only" id="result-count" aria-live="polite"></p>
+      <div class="grid grid-3" id="gallery"></div>
+    </div>
+  </section>
+
+  <section class="section" id="instagram">
+    <div class="container">
+      <div class="banner">
+        <div>
+          <span class="script">Made with love</span>
+          <h2>See more on Instagram</h2>
+          <p>Fresh from our Mangaluru kitchen — new cakes every week.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" id="insta-link" target="_blank" rel="noopener"><span data-icon="insta"></span><span id="insta-handle">Instagram</span></a>
+          <a class="btn btn-outline" data-wa><span data-icon="chat"></span>Message us on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+  (function () {
+    const { C, D, esc, waLink, ICONS } = window.CC;
+    const grid = document.getElementById('gallery');
+    const filters = document.getElementById('filters');
+    const label = id => (D.occasions.find(o => o.id === id) || {}).label;
+
+    grid.innerHTML = D.gallery.map(g => `
+      <article class="card product" data-occasion="${g.occasion}">
+        <div class="product-media"><img src="${g.img}" alt="${esc(g.alt)}" loading="lazy" width="600" height="450"><span class="tag">${esc(label(g.occasion))}</span></div>
+        <div class="product-body">
+          <h3 style="margin:0">${esc(g.name)}</h3>
+          <p>${esc(g.desc)}</p>
+          <span class="tag tag-pink" style="align-self:flex-start">Eggless available</span>
+          <div class="product-actions two-equal">
+            <a class="btn btn-primary" href="${waLink(`Hi ${C.name}! I'd like a cake similar to "${g.name}" from your gallery.`)}" target="_blank" rel="noopener">${ICONS.chat}<span>Order similar</span></a>
+            <a class="btn btn-outline" href="custom-cake.html?design=${encodeURIComponent(g.name)}">Customise</a>
+          </div>
+        </div>
+      </article>`).join('');
+
+    const all = [{ id: 'all', label: 'All' }, ...D.occasions];
+    filters.innerHTML = all.map(o => `<button type="button" class="chip" data-occ="${o.id}" aria-pressed="false">${o.label}</button>`).join('');
+    const param = new URLSearchParams(location.search).get('occasion');
+    let active = all.some(o => o.id === param) ? param : 'all';
+
+    function apply() {
+      let n = 0;
+      grid.querySelectorAll('[data-occasion]').forEach(c => { c.hidden = active !== 'all' && c.dataset.occasion !== active; if (!c.hidden) n++; });
+      filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.occ === active)));
+      document.getElementById('result-count').textContent = `${n} cake${n === 1 ? '' : 's'} shown`;
+      const url = new URL(location.href);
+      if (active === 'all') url.searchParams.delete('occasion'); else url.searchParams.set('occasion', active);
+      history.replaceState(null, '', url);
+    }
+    filters.addEventListener('click', e => {
+      const b = e.target.closest('button[data-occ]');
+      if (b) { active = b.dataset.occ; apply(); }
+    });
+    apply();
+
+    const insta = document.getElementById('insta-link');
+    if (C.instagram) {
+      insta.href = `https://instagram.com/${C.instagram}`;
+      document.getElementById('insta-handle').textContent = '@' + C.instagram;
+    } else {
+      insta.remove();
+    }
+  })();
+</script>
+</body>
+</html>

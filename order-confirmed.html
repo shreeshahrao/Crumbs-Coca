@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Placed — Crumb &amp; Cocoa</title>
+<meta name="description" content="Your Crumb &amp; Cocoa order summary.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#622626">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="confirmed">
+<div id="site-header"></div>
+
+<main>
+  <section class="section">
+    <div class="container narrow">
+      <div id="no-order" class="card empty" hidden>
+        <span data-icon="bag"></span>
+        <h1 class="h2-like">No recent order</h1>
+        <p class="muted">We couldn't find an order placed from this browser.</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" href="menu.html">Browse the menu</a>
+          <a class="btn btn-outline" data-wa><span data-icon="chat"></span>Message us on WhatsApp</a>
+        </div>
+      </div>
+
+      <article id="order" class="card card-pad confirm" hidden>
+        <div class="confirm-icon" data-icon="check"></div>
+        <span class="eyebrow">Freshly baked, made to order</span>
+        <h1 class="h2-like">Thank you, <span id="o-name"></span>!</h1>
+        <p class="muted" id="o-lead">We opened WhatsApp with your order filled in. Press send there, and we'll confirm your slot and share a secure payment link.</p>
+        <div class="send-box" id="send-box" hidden>
+          <p><strong>One more step:</strong> WhatsApp didn't open automatically. Tap below and press send so the order reaches us.</p>
+        </div>
+
+        <dl class="details">
+          <div><dt>Order ID</dt><dd><span id="o-id"></span> <button class="copy-btn" type="button" id="copy-id">Copy</button></dd></div>
+          <div><dt>Delivery</dt><dd id="o-when"></dd></div>
+          <div><dt>Area</dt><dd id="o-area"></dd></div>
+          <div><dt>Items</dt><dd id="o-items"></dd></div>
+          <div><dt>Payment</dt><dd id="o-pay"></dd></div>
+          <div class="total"><dt>Total</dt><dd id="o-total"></dd></div>
+        </dl>
+
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" id="send-wa" data-wa target="_blank" rel="noopener"><span data-icon="chat"></span><span id="send-label">Open order in WhatsApp</span></a>
+          <a class="btn btn-outline" href="index.html">Back to Home</a>
+        </div>
+      </article>
+
+      <div class="card card-pad" style="margin-top:24px">
+        <div class="layout-split tight">
+          <img src="images/image-3.svg" alt="" width="224" height="224" style="width:140px;margin:0 auto">
+          <div>
+            <h2 class="h3-like">Freshly baked for your slot</h2>
+            <p class="muted">Your cake is baked fresh on the day of delivery. We'll message you on WhatsApp when it leaves our kitchen for your chosen slot.</p>
+            <p class="small">Need to change the cake message or a delivery note? <a class="link" data-wa>Message us on WhatsApp</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">Simple ordering</span><h2>What happens next</h2></div></div>
+      <div class="grid grid-3">
+        <div class="card card-pad"><span class="step-num">1</span><h3>We confirm</h3><p class="muted">We check your slot and reply on WhatsApp with your confirmation and payment link.</p></div>
+        <div class="card card-pad"><span class="step-num">2</span><h3>We bake</h3><p class="muted">Every cake is baked on the day of delivery, with eggless options across the menu.</p></div>
+        <div class="card card-pad"><span class="step-num">3</span><h3>We deliver</h3><p class="muted">Delivered across Mangaluru in your chosen slot, between 10 AM and 9 PM or at midnight.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+  (function () {
+    const { store, inr, esc, prettyDate, waLink, toast } = window.CC;
+    const o = store.get('cc_last_order_v1', null);
+    if (!o) { document.getElementById('no-order').hidden = false; return; }
+    document.getElementById('order').hidden = false;
+    const blocked = new URLSearchParams(location.search).get('send') === '1';
+    if (blocked) {
+      document.getElementById('send-box').hidden = false;
+      document.getElementById('o-lead').textContent = "Your order is ready — send it to us on WhatsApp and we'll confirm your slot and share a secure payment link.";
+      document.getElementById('send-label').textContent = 'Send order on WhatsApp';
+    }
+    document.getElementById('o-name').textContent = o.customer.name.split(' ')[0];
+    document.getElementById('o-id').textContent = o.id;
+    document.getElementById('o-when').textContent = `${prettyDate(o.delivery.date)} · ${o.slot}`;
+    document.getElementById('o-area').textContent = o.area;
+    document.getElementById('o-items').innerHTML = o.items.map(i => `${esc(i.name)} · ${esc(i.option)} · ${esc(i.style)} × ${i.qty}`).join('<br>');
+    document.getElementById('o-pay').textContent = `${o.payment} — payment link sent on WhatsApp after confirmation`;
+    document.getElementById('o-total').textContent = inr(o.total) + (o.feeKnown ? '' : ' + delivery');
+    document.getElementById('send-wa').href = waLink(o.whatsappText);
+    document.getElementById('copy-id').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(o.id); toast('Order ID copied'); }
+      catch (_) { toast('Order ID: ' + o.id); }
+    });
+  })();
+</script>
+</body>
+</html>

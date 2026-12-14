@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — Crumb &amp; Cocoa</title>
+<meta name="description" content="Enter your delivery details and place your Crumb &amp; Cocoa order.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#622626">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="checkout">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <div>
+        <ol class="crumbs"><li><a href="cart.html">Cart</a></li><li aria-current="step">Checkout</li><li>Confirmation</li></ol>
+        <h1>Checkout</h1>
+        <p class="lead">Freshly baked, made to order · Mangaluru</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div id="checkout-empty" class="card empty" hidden>
+        <span data-icon="bag"></span>
+        <h2>Nothing to check out yet</h2>
+        <p class="muted">Your cart is empty. Add a bake from the menu to start an order.</p>
+        <a class="btn btn-primary" href="menu.html">Browse the menu</a>
+      </div>
+
+      <form id="checkout-form" class="layout-aside" novalidate hidden>
+        <div class="stack">
+          <div class="card card-pad">
+            <div class="row-between"><h2 class="h3-like">Delivery details</h2><span class="tag tag-pink"><span data-icon="pin" class="tag-icon"></span>Mangaluru</span></div>
+            <div class="form-grid two" style="margin-top:16px">
+              <div class="field">
+                <label for="c-name">Full name</label>
+                <input class="input" id="c-name" name="name" autocomplete="name" placeholder="Ananya Rao" required>
+                <span class="error-msg" data-error-for="name"></span>
+              </div>
+              <div class="field">
+                <label for="c-phone">Phone (WhatsApp number)</label>
+                <input class="input" id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 98450 12345" required>
+                <span class="error-msg" data-error-for="phone"></span>
+              </div>
+              <div class="field full" data-address>
+                <label for="c-address">Full delivery address</label>
+                <textarea class="input" id="c-address" name="address" autocomplete="street-address" placeholder="Flat / House no., Building, Street, Area" required></textarea>
+                <span class="error-msg" data-error-for="address"></span>
+              </div>
+              <div class="field full" data-address>
+                <label for="c-landmark">Landmark <span class="opt">(optional)</span></label>
+                <input class="input" id="c-landmark" name="landmark" placeholder="Near Kadri Park / opposite temple">
+              </div>
+            </div>
+            <div class="chosen-slot">
+              <span data-icon="clock"></span>
+              <div><span class="small-label">Delivery</span><strong id="chosen-slot"></strong><span class="muted small" id="chosen-area"></span></div>
+              <a class="btn btn-outline btn-sm" href="cart.html#delivery">Change</a>
+            </div>
+          </div>
+
+          <fieldset class="card card-pad">
+            <legend class="h3-like">Payment method</legend>
+            <p class="muted small">Choose how you'd like to pay. Once we confirm your slot on WhatsApp, we send a secure payment link for this method.</p>
+            <div class="stack-sm">
+              <label class="pay-option"><input type="radio" name="payment" value="UPI" checked><span><strong>UPI</strong><span class="muted small">GPay, PhonePe, Paytm</span></span><span class="tag" style="margin-left:auto">Instant</span></label>
+              <label class="pay-option"><input type="radio" name="payment" value="Card"><span><strong>Card</strong><span class="muted small">Credit or debit card (Visa, Mastercard, RuPay)</span></span></label>
+              <label class="pay-option"><input type="radio" name="payment" value="Net banking"><span><strong>Net banking</strong><span class="muted small">All major Indian banks</span></span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <aside class="card card-pad summary" aria-labelledby="sum-title">
+          <h2 class="h3-like" id="sum-title">Order summary</h2>
+          <ul class="mini-list" id="mini-list"></ul>
+          <div id="summary"></div>
+          <p class="error-msg" id="place-error" role="alert"></p>
+          <button class="btn btn-primary btn-block" type="submit" id="place-btn">Place order</button>
+          <p class="hint" style="text-align:center;margin-top:12px">Placing your order opens WhatsApp with everything filled in. Press send, and we'll confirm and share your payment link. By ordering you agree to our <a class="link" href="policies.html">policies</a>.</p>
+        </aside>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/order.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

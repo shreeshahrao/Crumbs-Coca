@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu — Crumb &amp; Cocoa, Mangaluru</title>
+<meta name="description" content="Cakes, cupcakes, brownies and cookies from Crumb &amp; Cocoa. Prices include standard decoration; eggless options on everything. Delivered across Mangaluru.">
+<meta property="og:title" content="Menu — Crumb &amp; Cocoa">
+<meta property="og:image" content="images/image-18.png">
+<meta name="theme-color" content="#622626">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="menu">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Home bakery · Mangaluru</span>
+        <h1>Menu</h1>
+        <p class="lead">Freshly baked, made to order. Prices include standard decoration. Custom designs priced on request.</p>
+      </div>
+      <div class="note-card"><span data-icon="gift"></span><div><strong>Delivering daily 10 AM – 9 PM</strong>Order by 6 PM for next-day delivery · Custom cakes need 2 days</div></div>
+    </div>
+  </section>
+
+  <div class="filter-bar">
+    <div class="container">
+      <div class="chips chips-scroll" id="filters" role="group" aria-label="Filter by category"></div>
+      <span class="script small-script">Eggless available</span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <p class="sr-only" id="result-count" aria-live="polite"></p>
+      <div class="grid grid-3" id="products"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="banner">
+        <div>
+          <h2>Want something designed just for you?</h2>
+          <p>Custom cakes need 2 days. Tell us your flavour, weight and date and we'll confirm on WhatsApp within an hour.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="custom-cake.html">Order a custom cake</a>
+          <a class="btn btn-outline" data-wa><span data-icon="chat"></span>Ask on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+  (function () {
+    const { D, productCard, wireProductCards } = window.CC;
+    const grid = document.getElementById('products');
+    const filters = document.getElementById('filters');
+    grid.innerHTML = D.products.map(productCard).join('');
+    wireProductCards(grid);
+
+    const params = new URLSearchParams(location.search);
+    let active = D.categories.some(c => c.id === params.get('cat')) ? params.get('cat') : 'all';
+
+    function apply() {
+      let shown = 0;
+      grid.querySelectorAll('[data-product]').forEach(card => {
+        const on = active === 'all' || card.dataset.category.split(' ').includes(active);
+        card.hidden = !on;
+        if (on) shown++;
+      });
+      filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cat === active)));
+      document.getElementById('result-count').textContent = `${shown} item${shown === 1 ? '' : 's'} shown`;
+      const url = new URL(location.href);
+      if (active === 'all') url.searchParams.delete('cat'); else url.searchParams.set('cat', active);
+      history.replaceState(null, '', url);
+    }
+
+    filters.innerHTML = D.categories.map(c => `<button type="button" class="chip" data-cat="${c.id}" aria-pressed="false">${c.label}</button>`).join('');
+    filters.addEventListener('click', e => {
+      const b = e.target.closest('button[data-cat]');
+      if (!b) return;
+      active = b.dataset.cat;
+      apply();
+    });
+    apply();
+  })();
+</script>
+</body>
+</html>

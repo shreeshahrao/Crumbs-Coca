@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Cart — Crumb &amp; Cocoa</title>
+<meta name="description" content="Review your Crumb &amp; Cocoa order, add a message on the cake and choose your delivery date, slot and area in Mangaluru.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#622626">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="cart">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <div>
+        <ol class="crumbs"><li aria-current="step">Cart</li><li>Checkout</li><li>Confirmation</li></ol>
+        <h1>Cart</h1>
+        <p class="lead">Freshly baked, made to order across Mangaluru.</p>
+      </div>
+      <div class="note-card"><span data-icon="clock"></span><div><strong>Order 1 day in advance</strong>Order by 6 PM for next-day delivery. Custom cakes need 2 days.</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div id="cart-empty" class="card empty" hidden>
+        <span data-icon="bag"></span>
+        <h2>Your cart is empty</h2>
+        <p class="muted">Add a bake to start your order, or message us on WhatsApp.</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" href="menu.html">Browse the menu</a>
+          <a class="btn btn-outline" data-wa><span data-icon="chat"></span>Order on WhatsApp</a>
+        </div>
+      </div>
+
+      <div id="cart-full" class="layout-aside" hidden>
+        <div class="stack">
+          <div class="card card-pad">
+            <div class="row-between"><h2 class="h3-like">Your cakes</h2><span class="muted small" id="item-count"></span></div>
+            <ul class="cart-list" id="cart-list"></ul>
+            <a class="link small" href="menu.html">← Continue shopping</a>
+          </div>
+
+          <form class="card card-pad" id="delivery-form" novalidate>
+            <h2 class="h3-like" id="delivery">Delivery date, slot &amp; area</h2>
+            <p class="muted small">Delivering daily 10 AM – 9 PM across Mangaluru, plus a midnight slot. Order by 6 PM for next-day delivery.</p>
+            <div class="form-grid two" style="margin-top:16px">
+              <div class="field">
+                <label for="d-date">Delivery date</label>
+                <input class="input" id="d-date" name="date" type="date" required>
+                <span class="error-msg" data-error-for="date"></span>
+              </div>
+              <div class="field">
+                <label for="d-area">Delivery area (Mangaluru)</label>
+                <select class="input" id="d-area" name="area" required></select>
+                <span class="error-msg" data-error-for="area"></span>
+              </div>
+              <div class="field full">
+                <span class="label" id="lbl-slot">Delivery slot</span>
+                <div class="chips" role="radiogroup" aria-labelledby="lbl-slot" id="d-slot"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="card card-pad summary" aria-labelledby="sum-title">
+          <h2 class="h3-like" id="sum-title">Order summary</h2>
+          <div id="summary"></div>
+          <div class="slot-pill"><span data-icon="clock"></span><span id="slot-text"></span></div>
+          <p class="error-msg" id="checkout-error" role="alert"></p>
+          <button class="btn btn-primary btn-block" type="button" id="to-checkout">Proceed to checkout <span data-icon="arrow"></span></button>
+          <a class="btn btn-outline btn-block" id="cart-wa" data-wa style="margin-top:10px"><span data-icon="chat"></span>Order on WhatsApp</a>
+          <p class="hint" style="text-align:center;margin-top:12px">UPI (GPay, PhonePe, Paytm), cards &amp; net banking accepted.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/order.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

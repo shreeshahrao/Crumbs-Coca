@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Cake Order — Crumb &amp; Cocoa, Mangaluru</title>
+<meta name="description" content="Order a custom celebration cake in Mangaluru. Share your flavour, weight, date and a reference photo — we confirm price and availability on WhatsApp within an hour.">
+<meta property="og:title" content="Custom Cake Order — Crumb &amp; Cocoa">
+<meta property="og:image" content="images/image-22.png">
+<meta name="theme-color" content="#622626">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="custom">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Home bakery · Mangaluru</span>
+        <h1>Custom Cake Order</h1>
+        <p class="lead">Freshly baked, made to order — share your flavour, weight and celebration date below.</p>
+      </div>
+      <p class="muted small">Delivering daily 10 AM – 9 PM across Mangaluru</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container layout-aside">
+      <form class="card card-pad" id="custom-form" novalidate>
+        <h2 class="h3-like">Cake specification</h2>
+        <p class="muted small">Fill in the details for your celebration cake. No payment is taken until we confirm.</p>
+
+        <div class="form-grid two" style="margin-top:20px">
+          <div class="field">
+            <label for="cf-name">Your name</label>
+            <input class="input" id="cf-name" name="name" autocomplete="name" placeholder="e.g. Ananya Rao" required>
+            <span class="error-msg" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="cf-phone">Phone (WhatsApp number)</label>
+            <input class="input" id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 98XXX XXXXX" required>
+            <span class="error-msg" data-error-for="phone"></span>
+          </div>
+          <div class="field full">
+            <label for="cf-flavour">Flavour</label>
+            <select class="input" id="cf-flavour" name="flavour" required></select>
+            <span class="error-msg" data-error-for="flavour"></span>
+          </div>
+          <div class="field">
+            <span class="label" id="lbl-weight">Weight</span>
+            <div class="chips" role="radiogroup" aria-labelledby="lbl-weight" id="cf-weight"></div>
+          </div>
+          <div class="field">
+            <span class="label" id="lbl-egg">Egg or Eggless</span>
+            <div class="chips" role="radiogroup" aria-labelledby="lbl-egg" id="cf-egg"></div>
+          </div>
+          <div class="field">
+            <label for="cf-date">Delivery date <span class="opt">(min. 2 days ahead)</span></label>
+            <input class="input" id="cf-date" name="date" type="date" required>
+            <span class="error-msg" data-error-for="date"></span>
+          </div>
+          <div class="field">
+            <label for="cf-area">Delivery area (Mangaluru)</label>
+            <select class="input" id="cf-area" name="area" required></select>
+            <span class="error-msg" data-error-for="area"></span>
+          </div>
+          <div class="field full">
+            <span class="label" id="lbl-slot">Delivery slot</span>
+            <div class="chips" role="radiogroup" aria-labelledby="lbl-slot" id="cf-slot"></div>
+          </div>
+          <div class="field full">
+            <label for="cf-message">Message on the cake <span class="opt"><span id="msg-count">0</span> / 25</span></label>
+            <input class="input" id="cf-message" name="message" maxlength="25" placeholder="e.g. Happy Birthday Maya">
+          </div>
+          <div class="field full">
+            <label for="cf-notes">Design idea <span class="opt">(optional)</span></label>
+            <textarea class="input" id="cf-notes" name="notes" placeholder="Theme, colours, toppers, number of tiers…"></textarea>
+          </div>
+          <div class="field full">
+            <span class="label">Reference photo <span class="opt">(optional)</span></span>
+            <label class="upload" for="cf-photo" id="upload-box">
+              <input id="cf-photo" name="photo" type="file" accept="image/png,image/jpeg">
+              <span data-icon="cake" class="upload-icon"></span>
+              <strong>Tap to choose a reference cake photo (JPG, PNG)</strong>
+              <span class="hint">Helps us match colours and piping style. You'll attach it in the WhatsApp chat.</span>
+            </label>
+          </div>
+          <label class="check full">
+            <input type="checkbox" name="updates" checked>
+            <span><strong>Send me order updates on WhatsApp</strong><br><span class="hint">We'll share your price quote, payment link and delivery updates on WhatsApp.</span></span>
+          </label>
+        </div>
+
+        <div class="btn-row" style="margin-top:24px">
+          <button class="btn btn-primary" type="submit">Send order request</button>
+          <a class="btn btn-outline" data-wa="Hi Crumb & Cocoa! I'd like to discuss a custom cake."><span data-icon="chat"></span>Order on WhatsApp</a>
+        </div>
+        <p class="hint" style="margin-top:12px">Sending the request opens WhatsApp with your details filled in — just press send.</p>
+      </form>
+
+      <aside class="aside-stack">
+        <div class="card card-pad">
+          <span class="tag"><span data-icon="clock" class="tag-icon"></span>1-hour review notice</span>
+          <h3 style="margin-top:14px">We'll confirm price and availability on WhatsApp within 1 hour.</h3>
+          <p class="muted small">Custom cakes need 2 days. Once we review your flavour, weight and reference photo, we send a confirmation and a secure payment link on WhatsApp.</p>
+          <img src="images/image-2.svg" alt="" width="224" height="224" style="margin:8px auto 0;width:160px">
+          <p class="small muted" style="text-align:center;margin:0"><span class="script" style="font-size:1.3rem">Made with love</span>Standard decoration included in menu cakes; custom designs priced on request.</p>
+        </div>
+        <p class="script" style="font-size:1.25rem;text-align:center">No payment needed until we confirm your slot.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">How custom orders work</span><h2>From idea to doorstep</h2></div></div>
+      <div class="grid grid-3">
+        <div class="card card-pad"><span class="step-num">1</span><h3>Share your cake idea</h3><p class="muted">Pick your flavour, weight, eggless preference and send a reference photo.</p></div>
+        <div class="card card-pad"><span class="step-num">2</span><h3>1-hour WhatsApp confirmation</h3><p class="muted">We check our baking schedule and send your final quote and payment link on WhatsApp.</p></div>
+        <div class="card card-pad"><span class="step-num">3</span><h3>Freshly baked &amp; delivered</h3><p class="muted">Baked fresh on the morning of your celebration and delivered in your chosen slot.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timings">
+    <div class="container layout-split">
+      <div>
+        <span class="eyebrow">Delivery timings</span>
+        <h2>Pick a slot that suits your celebration</h2>
+        <p class="muted">Delivering every day across Mangaluru.</p>
+        <div class="card card-pad" id="slot-table"></div>
+      </div>
+      <img class="rounded-img" src="images/image-22.png" alt="Two-tier floral cake on a stand in a home kitchen" loading="lazy" width="1200" height="896">
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/custom-cake.js"></script>
+</body>
+</html>
